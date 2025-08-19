@@ -1,0 +1,65 @@
+2025-08-19 10:53:35 [main] INFO  com.testPackage.entrataTest - Browser launched and Entrata page opened.
+2025-08-19 10:53:35 [main] INFO  com.testPackage.entrataTest - Page title verified successfully.
+2025-08-19 10:53:36 [main] INFO  com.testPackage.entrataTest - Sign in button is enabled.
+2025-08-19 10:53:39 [main] INFO  com.testPackage.entrataTest - Watch Demo button is enabled.
+2025-08-19 10:53:42 [main] INFO  com.testPackage.entrataTest - Products dropdown items count: 58
+2025-08-19 10:53:43 [main] INFO  com.testPackage.entrataTest - Product link: ProspectPortal
+2025-08-19 10:53:43 [main] INFO  com.testPackage.entrataTest - Product link: LeadManager
+2025-08-19 10:53:43 [main] INFO  com.testPackage.entrataTest - Product link: Digital Marketing Bundle
+2025-08-19 10:53:43 [main] INFO  com.testPackage.entrataTest - Product link: 
+2025-08-19 10:53:43 [main] INFO  com.testPackage.entrataTest - Product link: ReputationAdvisor
+2025-08-19 10:53:43 [main] INFO  com.testPackage.entrataTest - Product link: ResidentPay
+2025-08-19 10:53:43 [main] INFO  com.testPackage.entrataTest - Product link: ResidentVerify
+2025-08-19 10:53:43 [main] INFO  com.testPackage.entrataTest - Product link: Access Connect
+2025-08-19 10:53:43 [main] INFO  com.testPackage.entrataTest - Product link: Message Center
+2025-08-19 10:53:43 [main] INFO  com.testPackage.entrataTest - Product link: Facilities Management
+2025-08-19 10:53:43 [main] INFO  com.testPackage.entrataTest - Product link: SiteTablet
+2025-08-19 10:53:43 [main] INFO  com.testPackage.entrataTest - Product link: Leasing Center
+2025-08-19 10:53:43 [main] INFO  com.testPackage.entrataTest - Product link: Accounting
+2025-08-19 10:53:43 [main] INFO  com.testPackage.entrataTest - Product link: Budgeting
+2025-08-19 10:53:44 [main] INFO  com.testPackage.entrataTest - Product link: Job Costing
+2025-08-19 10:53:44 [main] INFO  com.testPackage.entrataTest - Product link: Procure to Pay
+2025-08-19 10:53:44 [main] INFO  com.testPackage.entrataTest - Product link: Bill Pay
+2025-08-19 10:53:44 [main] INFO  com.testPackage.entrataTest - Product link: ResidentUtility
+2025-08-19 10:53:44 [main] INFO  com.testPackage.entrataTest - Product link: Utility Expense Management
+2025-08-19 10:53:44 [main] INFO  com.testPackage.entrataTest - Product link: Utility Procurement
+2025-08-19 10:53:44 [main] INFO  com.testPackage.entrataTest - Product link: Sales Tax Audits
+2025-08-19 10:53:44 [main] INFO  com.testPackage.entrataTest - Product link: Sustainable Energy Management
+2025-08-19 10:53:44 [main] INFO  com.testPackage.entrataTest - Product link: Training Services
+2025-08-19 10:53:44 [main] INFO  com.testPackage.entrataTest - Product link: 
+2025-08-19 10:53:44 [main] INFO  com.testPackage.entrataTest - Product link: 
+2025-08-19 10:53:44 [main] INFO  com.testPackage.entrataTest - Product link: 
+2025-08-19 10:53:44 [main] INFO  com.testPackage.entrataTest - Product link: 
+2025-08-19 10:53:44 [main] INFO  com.testPackage.entrataTest - Product link: 
+2025-08-19 10:53:44 [main] INFO  com.testPackage.entrataTest - Product link: 
+2025-08-19 10:53:44 [main] INFO  com.testPackage.entrataTest - Product link: 
+2025-08-19 10:53:44 [main] INFO  com.testPackage.entrataTest - Product link: 
+2025-08-19 10:53:44 [main] INFO  com.testPackage.entrataTest - Product link: 
+2025-08-19 10:53:44 [main] INFO  com.testPackage.entrataTest - Product link: 
+2025-08-19 10:53:44 [main] INFO  com.testPackage.entrataTest - Product link: 
+2025-08-19 10:53:44 [main] INFO  com.testPackage.entrataTest - Product link: 
+2025-08-19 10:53:44 [main] INFO  com.testPackage.entrataTest - Product link: 
+2025-08-19 10:53:44 [main] INFO  com.testPackage.entrataTest - Product link: 
+2025-08-19 10:53:44 [main] INFO  com.testPackage.entrataTest - Product link: 
+2025-08-19 10:53:44 [main] INFO  com.testPackage.entrataTest - Product link: 
+2025-08-19 10:53:45 [main] INFO  com.testPackage.entrataTest - Product link: 
+2025-08-19 10:53:45 [main] INFO  com.testPackage.entrataTest - Product link: 
+2025-08-19 10:53:45 [main] INFO  com.testPackage.entrataTest - Product link: 
+2025-08-19 10:53:45 [main] INFO  com.testPackage.entrataTest - Product link: 
+2025-08-19 10:53:45 [main] INFO  com.testPackage.entrataTest - Product link: 
+2025-08-19 10:53:45 [main] INFO  com.testPackage.entrataTest - Product link: 
+2025-08-19 10:53:45 [main] INFO  com.testPackage.entrataTest - Product link: 
+2025-08-19 10:53:45 [main] INFO  com.testPackage.entrataTest - Product link: 
+2025-08-19 10:53:45 [main] INFO  com.testPackage.entrataTest - Product link: 
+2025-08-19 10:53:45 [main] INFO  com.testPackage.entrataTest - Product link: 
+2025-08-19 10:53:45 [main] INFO  com.testPackage.entrataTest - Product link: 
+2025-08-19 10:53:45 [main] INFO  com.testPackage.entrataTest - Product link: 
+2025-08-19 10:53:45 [main] INFO  com.testPackage.entrataTest - Product link: 
+2025-08-19 10:53:45 [main] INFO  com.testPackage.entrataTest - Product link: 
+2025-08-19 10:53:45 [main] INFO  com.testPackage.entrataTest - Product link: 
+2025-08-19 10:53:45 [main] INFO  com.testPackage.entrataTest - Product link: 
+2025-08-19 10:53:45 [main] INFO  com.testPackage.entrataTest - Product link: 
+2025-08-19 10:53:45 [main] INFO  com.testPackage.entrataTest - Product link: 
+2025-08-19 10:53:45 [main] INFO  com.testPackage.entrataTest - Product link: 
+2025-08-19 10:53:46 [main] INFO  com.testPackage.entrataTest - Solutions dropdown items count: 18
+2025-08-19 10:53:55 [main] INFO  com.testPackage.entrataTest - Clicked on Careers link.

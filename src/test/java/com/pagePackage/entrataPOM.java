@@ -56,5 +56,6 @@ public class entrataPOM extends baseClass {
 	    public void clickCareers() {
 	        wait.until(ExpectedConditions.visibilityOf(careers));
 	        careers.click();
+	       
 	    }
 }
